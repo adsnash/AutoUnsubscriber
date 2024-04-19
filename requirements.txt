@@ -1,0 +1,6 @@
+AdvancedPrinter==1.2.0
+beautifulsoup4==4.12.3
+bs4==0.0.2
+pyzmail36==1.0.5
+pyzmail39==0.0.2
+soupsieve==2.5
